@@ -1,0 +1,6 @@
+{
+  "name": "Digital Complaint Portal",
+  "description": "A simple civic portal allowing local residents to submit complaints and track their resolution status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
